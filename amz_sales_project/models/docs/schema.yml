@@ -1,0 +1,101 @@
+
+# version: 2
+
+models:
+  - name: amz_sales_raw
+    description: "The raw data from Amazon sales data in US 2023"
+    columns:
+      - name: sku
+        description: '{{ doc("sku")}}'
+        tests:
+          - unique
+          - not_null
+
+      - name: price
+        description: '{{ doc("price")}}'
+
+      - name: review_avg
+        description: '{{ doc("review_avg")}}'
+      
+      - name: review_count
+        description: '{{ doc("review_count")}}'
+
+      - name: ranks
+        description: '{{ doc("ranks")}}'
+
+
+  - name: silver_amz_sales_data
+    description: "Parsed ranks Amazon sales data"
+    columns:
+      - name: sku
+        description: '{{ doc("sku")}}'
+        tests:
+          - unique
+          - not_null
+
+      - name: price
+        description: '{{ doc("price")}}'
+
+      - name: review_avg
+        description: '{{ doc("review_avg")}}'
+      
+      - name: review_count
+        description: '{{ doc("review_count")}}'
+
+      - name: category
+        description: '{{ doc("category")}}'
+ 
+      - name: rank
+        description: '{{ doc("rank")}}'
+
+
+  - name: gold_amz_category_aggregate
+    description: "Aggregate average review, review_count and rank for each category"
+    columns:
+      - name: category
+        description: '{{ doc("category")}}'
+        tests:
+          - not_null
+      
+      - name: average_price
+        description: '{{ doc("average_price")}}'
+
+      - name: average_review
+        description: '{{ doc("average_review")}}'
+
+      - name: average_count
+        description: '{{ doc("average_count")}}'
+
+      - name: average_rank
+        description: '{{ doc("average_rank")}}'
+      
+  - name: gold_amz_best_product_per_category
+    description: "Rank and list the highest_ranked product within its category, also list the rank of review within category"
+    columns:
+      - name: sku
+        description: '{{ doc("sku")}}'
+        tests:
+          - unique
+          - not_null
+      
+      - name: category
+        description: '{{ doc("category")}}'
+
+      - name: price
+        description: '{{ doc("price")}}'
+
+      - name: review_avg
+        description: '{{ doc("review_avg")}}'
+
+      - name: review_count
+        description: '{{ doc("review_count")}}'
+
+      - name: rank
+        description: '{{ doc("rank")}}'
+
+      - name: rank_per_category
+        description: '{{ doc("rank_per_category")}}'
+
+      - name: review_score_rn
+        description: '{{ doc("review_score_rn")}}'
+

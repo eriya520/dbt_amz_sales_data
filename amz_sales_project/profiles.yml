@@ -1,0 +1,10 @@
+amz_sales_project:
+  outputs:
+    dev:
+      type: duckdb
+      path: '../data/amz_sales_data.db'
+    prod:
+      type: duckdb
+      path: './data/prod_amz_sales_data.db' -- add two dot before /data for dbt compile --target prod and dbt run
+  target: dev
+    

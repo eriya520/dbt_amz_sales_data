@@ -1,0 +1,73 @@
+[0m14:43:39.159853 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A630F611C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A635087D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6350EBAC0>]}
+
+
+============================== 14:43:39.159853 | 73b82a2d-37a9-4a19-abed-933180814322 ==============================
+[0m14:43:39.159853 [info ] [MainThread]: Running with dbt=1.6.1
+[0m14:43:39.159853 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'no_print': 'None', 'invocation_command': 'dbt init', 'version_check': 'True', 'target_path': 'None', 'printer_width': '80', 'quiet': 'False', 'introspect': 'True', 'log_path': 'logs', 'warn_error': 'None', 'write_json': 'True', 'partial_parse': 'True', 'log_format': 'default', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\eriya\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m14:44:48.446222 [debug] [MainThread]: Starter project path: C:\Users\eriya\AppData\Roaming\Python\Python39\site-packages\dbt\include\starter_project
+[0m14:44:48.574548 [info ] [MainThread]: 
+Your new dbt project "amz_sales_project" was created!
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m14:44:48.574548 [info ] [MainThread]: Setting up your profile.
+[0m14:44:51.966159 [info ] [MainThread]: No sample profile found for duckdb.
+[0m14:44:51.966159 [debug] [MainThread]: Command `dbt init` succeeded at 14:44:51.966159 after 72.83 seconds
+[0m14:44:51.966159 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A630F611C0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A635057D90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002A6351B1910>]}
+[0m14:44:51.966159 [debug] [MainThread]: Flushing usage events
+[0m11:40:00.653340 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 11:40:00.666732 | 5cb3509e-6fae-4ad8-8207-4df45026c94a ==============================
+[0m11:40:00.666732 [info ] [MainThread]: Running with dbt=1.6.1
+[0m11:40:00.668014 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'fail_fast': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'no_print': 'None', 'log_format': 'default', 'version_check': 'True', 'invocation_command': 'dbt debug', 'printer_width': '80', 'partial_parse': 'True', 'introspect': 'True', 'quiet': 'False', 'warn_error': 'None', 'write_json': 'True', 'log_path': 'logs', 'target_path': 'None', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\eriya\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m11:40:00.668014 [info ] [MainThread]: dbt version: 1.6.1
+[0m11:40:00.669042 [info ] [MainThread]: python version: 3.9.7
+[0m11:40:00.669847 [info ] [MainThread]: python path: C:\ProgramData\Anaconda3\python.exe
+[0m11:40:00.670688 [info ] [MainThread]: os info: Windows-10-10.0.26200-SP0
+[0m11:40:00.670688 [info ] [MainThread]: Using profiles dir at C:\Users\eriya\.dbt
+[0m11:40:00.670688 [info ] [MainThread]: Using profiles.yml file at C:\Users\eriya\.dbt\profiles.yml
+[0m11:40:00.670688 [info ] [MainThread]: Using dbt_project.yml file at D:\dbt_amz_sales_data\dbt_project.yml
+[0m11:40:00.673636 [info ] [MainThread]: Configuration:
+[0m11:40:00.673636 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m11:40:00.674669 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m11:40:00.675784 [info ] [MainThread]: Required dependencies:
+[0m11:40:00.676169 [debug] [MainThread]: Executing "git --help"
+[0m11:40:00.708474 [debug] [MainThread]: STDOUT: "b"usage: git [--version] [--help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--bare]\n           [--git-dir=<path>] [--work-tree=<path>] [--namespace=<name>]\n           [--super-prefix=<path>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone             Clone a repository into a new directory\n   init              Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add               Add file contents to the index\n   mv                Move or rename a file, a directory, or a symlink\n   restore           Restore working tree files\n   rm                Remove files from the working tree and from the index\n   sparse-checkout   Initialize and modify the sparse-checkout\n\nexamine the history and state (see also: git help revisions)\n   bisect            Use binary search to find the commit that introduced a bug\n   diff              Show changes between commits, commit and working tree, etc\n   grep              Print lines matching a pattern\n   log               Show commit logs\n   show              Show various types of objects\n   status            Show the working tree status\n\ngrow, mark and tweak your common history\n   branch            List, create, or delete branches\n   commit            Record changes to the repository\n   merge             Join two or more development histories together\n   rebase            Reapply commits on top of another base tip\n   reset             Reset current HEAD to the specified state\n   switch            Switch branches\n   tag               Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch             Download objects and refs from another repository\n   pull              Fetch from and integrate with another repository or a local branch\n   push              Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m11:40:00.708474 [debug] [MainThread]: STDERR: "b''"
+[0m11:40:00.708474 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m11:40:00.708474 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m11:40:00.708474 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m11:40:00.708474 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\eriya\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m11:40:00.708474 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <D:\dbt_amz_sales_data\dbt_project.yml> not found
+
+[0m11:40:00.708474 [debug] [MainThread]: Command `dbt debug` failed at 11:40:00.708474 after 0.07 seconds
+[0m11:40:00.708474 [debug] [MainThread]: Flushing usage events
+[0m14:15:33.101861 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 14:15:33.116473 | f3ad322d-078f-41b6-aaf4-f39d3b90cf04 ==============================
+[0m14:15:33.116473 [info ] [MainThread]: Running with dbt=1.6.1
+[0m14:15:33.116473 [debug] [MainThread]: running dbt with arguments {'fail_fast': 'False', 'debug': 'False', 'log_cache_events': 'False', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'warn_error_options': 'WarnErrorOptions(include=[], exclude=[])', 'no_print': 'None', 'invocation_command': 'dbt init', 'version_check': 'True', 'log_format': 'default', 'printer_width': '80', 'partial_parse': 'True', 'log_path': 'logs', 'introspect': 'True', 'warn_error': 'None', 'write_json': 'True', 'target_path': 'None', 'quiet': 'False', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\eriya\\.dbt', 'use_experimental_parser': 'False', 'use_colors': 'True', 'indirect_selection': 'eager'}
+[0m14:15:42.329367 [info ] [MainThread]: A project called amz_sales_project already exists here.
+[0m14:15:42.336238 [debug] [MainThread]: Command `dbt init` succeeded at 14:15:42.333000 after 9.23 seconds
+[0m14:15:42.337519 [debug] [MainThread]: Flushing usage events
